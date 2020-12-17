@@ -130,4 +130,39 @@ b. JSON
 
 ![SOAP Web Service](https://github.com/Amitha353/SpringMicroservices/blob/main/Images/SOAP.PNG)
 
+--------------------------------------------------------------------------------
+### Introduction to RESTful Web Services
+* REST - REpresentational State Transfer - coined by Roy Fielding.
+- Roy Fielding - developed HTTP protocol.
+
+* RESTful web services try to define services using the different concepts that are already present in HTTP.
+
+#### Resource - Key Abstraction
+* A resource is anything that you would want to expose to the outside world through your application.
+* A resource has an URI (Uniform Resource Identifier):
+ - /user/A/todos/1
+ - /user/A/todos
+ - /user/A
+* A Resource can have different representations
+ - XML
+ - HTML
+ - JSON
+* EXAMPLES
+ - Create a User - POST /users
+ - Delete a User - DELETE /users/1
+ - Get all Users - GET/users
+ - Get one Users - GET /users/1
+
+* Data Exchange Format:
+ - No Restriction. JSON is popular.
+* Transport
+ - Only HTTP
+* Service Defintion
+ - No Standard. WADL/ Swagger/...
+
+* WADL - Web Application Definition Language - Format to specify your RESTful Web services.
+
+##### REST focuses on your resources and how do you perform actions on them making best use of HTTP.
+
+--------------------------------------
 #### [Reference](https://github.com/in28minutes/spring-microservices)
