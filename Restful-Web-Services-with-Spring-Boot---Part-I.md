@@ -65,3 +65,5 @@
  - Dispatcher Servlet will make use of Jackson to perform the conversion to JSON.
 - The helloworldbean is converted to JSON and sent back.
 
+### Step 6 - Hello World service with a path variable.
+### Step 7 - Creating User Bean and User Service.
