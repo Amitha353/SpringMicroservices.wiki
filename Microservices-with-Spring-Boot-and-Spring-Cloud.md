@@ -53,10 +53,57 @@ b. JSON
 - Application A needs to send a request to the web service and once it gets the response it needs to be able to process it.
 * Service Definition:
  - Every web service offers a service definition
- - The service definition would specify:
+ - The service definition would specify: <br />
    i. Request/Response Format - JSON, XML, etc.<br />
    ii. Request Structure <br />
    iii. Response Structure <br />
    iv. Endpoint <br />
+
+-------------------------------------------
+### Web Services - Key Terminology
+
+1. Request and Response
+* Request - Input to the web service.
+* Response - Output from a web service.
+
+2. Message Exchange Format
+- It is the format of the request and the response.
+- XML and JSON
+
+3. Service Provider or Server & Service Consumer or Client
+<br/>
+                 -----Request------->
+
+| Application A |---------------------| WebService |
+
+                 <-----Response-------
+
+- Application A wants to consume a service from the web service.
+- The Web Service is called the service provider.
+- Service provider is the one which hosts the web service.
+- The service consumer is the one which is consuming the web service. Application A is the client.
+
+` | Java Application  | ----------------------> | WebService | `<br />
+` | DotNet Application |-----------| `<br />
+` |  PHP Application   |-----------|` <br />
+
+* In the above example, the java application, the dot net application and the PHP application are all consumers of the web service.
+
+4. Service Definition
+- The Service Definition is the contract between the service provider and the service consumers.
+- The Service Definition states:
+  1. Request/Response Format
+  2. Request Structure
+  3. Response Structure
+  4. Endpoint
+
+5. Transport (HTTP and MQ)
+- Transport defines how a service is called - over the web or queue.
+- In MQ - use communication over a queue.
+  * A service requestor would place a message in a queue.
+  * The service provider would be listening on the queue.
+  * As soon as there's a request on the queue it would take the request, do the processing of it, create the response from the queue and place it back in the queue.
+  * The transport used is the MQ.
+
 
 ##### [Reference](https://github.com/in28minutes/spring-microservices)
