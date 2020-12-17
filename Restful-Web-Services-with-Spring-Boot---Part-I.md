@@ -31,7 +31,37 @@
 6. Create posts for a User           - POST /users/{id}/posts
 7. Retrieve details of a post        - GET  /users/{id}/posts/{post_id}
 
-### Step 3 - Create a HelloWorldBean request
+### Step 3 - Create a Hello World Service
+ - returns a getmapping request.
+
+### Step 4 - Create a HelloWorldBean request
 - Class object that in turn returns a String.
 - Getter, Setter and toString Method.
 - Without a Getter - encounter an error - No converter found for return value of type.
+
+### Step 5 - Quick Review of Spring Boot Auto Configuration and Dispatcher Servlet
+- `logging.level.org.springframework = debug`
+* AUTO-CONFIGURATION REPORT
+ - Consists of a lot of details.
+ - Configuration of Dispatcher Servlet.
+ - All the configurations are getting fired because of <b>Spring boot auto configuration</b>
+ - Spring boot looks at all the classes, all the jars which are available on the classpath and auto configures different things like dispatcher servlet.
+ - <b>HTTP message converters</b> - bean is automatically converted to JSON.
+ - Jackson to object mapper - converted from JSON to bean and bean to JSON.
+
+1. Who is configuring dispatcher servlet?
+ - Spring Boot Auto configure
+2. How does the HelloWorldBean object get converted to JSON?
+ - Jackson to object mapper
+3. Who is configuring the error mapping?
+ - Spring Boot Auto Configuration.
+
+* Dispatcher Servlet is handling all the requests. (/)
+ - Follows a pattern called front controller.
+ - Dispatcher Servlet is the front controller for Spring MVC framework.
+ - Dispatcher Servlet knows the various mappings present in the application.
+ - Once the dispatcher servlet gets the request, it determines which is the right controller to execute that request.
+ - Once the bean is returned, dispatcher servlet looks at how do I send the response back.
+ - Dispatcher Servlet will make use of Jackson to perform the conversion to JSON.
+- The helloworldbean is converted to JSON and sent back.
+
