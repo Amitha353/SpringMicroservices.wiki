@@ -71,7 +71,7 @@ b. JSON
 - XML and JSON
 
 3. Service Provider or Server & Service Consumer or Client
-<br/>
+
                  -----Request------->
 
 | Application A |---------------------| WebService |
@@ -108,5 +108,25 @@ b. JSON
 ![Communication Over Queue](https://github.com/Amitha353/SpringMicroservices/blob/main/Images/MQ.PNG)
 
 --------------------------------------
+### Introduction to SOAP Web Service
+* SOAP - Simple Object Access Protocol.
+- SOAP  defines a specific way of building web services.
+- SOAP uses XML for Request and Response exchange format.
+- SOAP defines a specific XML request and response structure.
+  * It should have a SOAP-ENVELOPE
+    - SOAP-ENV: Header 
+       - Contains meta information like authentication, authorization, signature, etc.
+    - SOAP-ENV: Body
+       - Real content of the request or response.
+
+* SOAP defines a format for your request and response.
+* SOAP does not pose any restrictions on your transport - can either use HTTP or MQ.
+* In SOAP, the service definition is typically done using web service definition language (WSDL).
+* WSDL Defines:
+  1. End point
+  2. All operations (CRUD)
+  3. Request Structure
+  4. Response Structure
+
 
 #### [Reference](https://github.com/in28minutes/spring-microservices)
