@@ -67,3 +67,4 @@
 
 ### Step 6 - Hello World service with a path variable.
 ### Step 7 - Creating User Bean and User Service.
+### Step 8 - Implementing GET methods for User Resource.
