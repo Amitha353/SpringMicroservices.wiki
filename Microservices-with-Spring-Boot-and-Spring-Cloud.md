@@ -128,5 +128,6 @@ b. JSON
   3. Request Structure
   4. Response Structure
 
+![SOAP Web Service](https://github.com/Amitha353/SpringMicroservices/blob/main/Images/SOAP.PNG)
 
 #### [Reference](https://github.com/in28minutes/spring-microservices)
