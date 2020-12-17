@@ -164,5 +164,6 @@ b. JSON
 
 ##### REST focuses on your resources and how do you perform actions on them making best use of HTTP.
 
+![RESTful Web Services](https://github.com/Amitha353/SpringMicroservices/blob/main/Images/REST.PNG)
 --------------------------------------
 #### [Reference](https://github.com/in28minutes/spring-microservices)
