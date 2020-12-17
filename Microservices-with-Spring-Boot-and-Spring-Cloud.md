@@ -105,5 +105,8 @@ b. JSON
   * As soon as there's a request on the queue it would take the request, do the processing of it, create the response from the queue and place it back in the queue.
   * The transport used is the MQ.
 
+![Communication Over Queue](https://github.com/Amitha353/SpringMicroservices/blob/main/Images/MQ.PNG)
 
-##### [Reference](https://github.com/in28minutes/spring-microservices)
+--------------------------------------
+
+#### [Reference](https://github.com/in28minutes/spring-microservices)
