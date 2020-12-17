@@ -54,9 +54,9 @@ b. JSON
 * Service Definition:
  - Every web service offers a service definition
  - The service definition would specify:
- 1. Request/Response Format - JSON, XML, etc.
- 2. Request Structure
- 3. Response Structure
- 4. Endpoint
+   i. Request/Response Format - JSON, XML, etc.
+   ii. Request Structure
+   iii. Response Structure
+   iv. Endpoint
 
 ##### [Reference](https://github.com/in28minutes/spring-microservices)
