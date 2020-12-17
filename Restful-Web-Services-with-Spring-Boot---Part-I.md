@@ -31,3 +31,7 @@
 6. Create posts for a User           - POST /users/{id}/posts
 7. Retrieve details of a post        - GET  /users/{id}/posts/{post_id}
 
+### Step 3 - Create a HelloWorldBean request
+- Class object that in turn returns a String.
+- Getter, Setter and toString Method.
+- Without a Getter - encounter an error - No converter found for return value of type.
