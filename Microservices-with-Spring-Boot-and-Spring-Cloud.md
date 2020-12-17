@@ -165,5 +165,23 @@ b. JSON
 ##### REST focuses on your resources and how do you perform actions on them making best use of HTTP.
 
 ![RESTful Web Services](https://github.com/Amitha353/SpringMicroservices/blob/main/Images/REST.PNG)
+
+--------------------------------------
+### SOAP vs RESTful Web Services
+1. Restrictions vs Architectural Approach
+ - SOAP - format of XML.
+ - REST - architectural style.
+2. Data Exchange Format 
+ - SOAP - data exchange format is XML (specifically SOAP XML).
+ - REST - no strict data exchange format - (XML / JSON , etc).
+3. Service Definition
+ - SOAP - uses WSDL (Web Service Definition Language).
+ - REST - no standard (many - WADL - Web Application Definition Language, Swagger).
+4. Transport
+ - SOAP - poses no restriction (HTTP or Messaging Queue (MQ))
+ - REST - very specific about making the best use of HTTP protocol.
+5. Ease of Implementation
+ - RESTful web services are easier to implement than SOAP.
+
 --------------------------------------
 #### [Reference](https://github.com/in28minutes/spring-microservices)
