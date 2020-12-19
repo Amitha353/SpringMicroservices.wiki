@@ -69,3 +69,16 @@
 ### Step 7 - Creating User Bean and User Service.
 ### Step 8 - Implementing GET methods for User Resource.
 ### Step 9 - Implementing POST Method to create User Resource.
+
+### Step 16 - Implementing HATEOAS for RESTful Services
+* HATEOS : Hypermedia as the engine of application state.
+
+- In POM.xml file add the following dependency
+
+`<dependency>`
+
+   `<groupId>org.springframework.boot</groupId>`
+
+   `<artifactId>spring-boot-starter-hateoas</artifactId>`
+
+`</dependency>`
